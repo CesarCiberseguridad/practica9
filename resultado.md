@@ -1,5 +1,4 @@
 * Herramientas de análisis estático de código para detección de vulnerabilidades
-
 En esta práctica investigaremos algunas herramientas de análisis estático de código para detección de vulnerabilidades.
 
 Utilizaremos un proyecto basado en *NodeJS*.
@@ -77,4 +76,5 @@ Incluye también en ~resultado.md~ un *enlace al repositorio público* donde has
 https://github.com/CesarCiberseguridad/practica9/tree/main
 
 Abre un issue y nómbrame mediante ~@albertofuentes74~ al terminar.
+
 
