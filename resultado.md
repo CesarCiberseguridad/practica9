@@ -1,9 +1,11 @@
 * Herramientas de análisis estático de código para detección de vulnerabilidades
+
 En esta práctica investigaremos algunas herramientas de análisis estático de código para detección de vulnerabilidades.
 
 Utilizaremos un proyecto basado en *NodeJS*.
 
 ** GitHub Dependabot
+
 DependaBot es una herramienta proporcionada por GitHub que se encarga de realizar análisis de dependencias de código en proyectos Open Source.
 
 [[./resultado_imagenes/PR9-01.png]]
@@ -75,3 +77,4 @@ Incluye también en ~resultado.md~ un *enlace al repositorio público* donde has
 https://github.com/CesarCiberseguridad/practica9/tree/main
 
 Abre un issue y nómbrame mediante ~@albertofuentes74~ al terminar.
+
