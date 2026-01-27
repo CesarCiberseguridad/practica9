@@ -78,4 +78,5 @@ Incluye también en ~resultado.md~ un *enlace al repositorio público* donde has
 
 https://github.com/CesarCiberseguridad/practica9/tree/main
 
-Abre un issue y nómbrame mediante ~@albertofuentes74~
+Abre un issue y nómbrame mediante ~@albertofuentes74~ al terminar.
+
